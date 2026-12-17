@@ -6,7 +6,7 @@ A small reproduction of the main result from **"Grokking: Generalization Beyond 
 
 This repo tests both claims on modular addition.
 
-![Grokking results](grokking.png)
+![Grokking results](results/grokking.png)
 
 ## Task
 
